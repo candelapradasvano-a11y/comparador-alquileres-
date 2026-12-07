@@ -1,5 +1,4 @@
 # CLIENTE TCP del comparador de alquileres
-# Basado en el "Cliente TCP" de las transparencias de la UD5 (semana 3).
 # El usuario escribe una capital, se la manda al servidor y muestra la respuesta.
 
 import webbrowser
@@ -7,7 +6,7 @@ from socket import *
 
 SEPARADOR = "\n###ENLACE###\n"  # el mismo que en servidor.py
 
-serverName = "localhost"  # si el servidor está en otro ordenador, pon aquí su IP
+serverName = "localhost"  # si el servidor está en otro ordenador 
 serverPort = 12000
 
 clientSocket = socket(AF_INET, SOCK_STREAM)      # socket TCP
