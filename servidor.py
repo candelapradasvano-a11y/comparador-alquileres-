@@ -1,5 +1,4 @@
 # SERVIDOR TCP del comparador de alquileres
-# Basado en el "Servidor TCP" de las transparencias de la UD5 (semana 3).
 # Espera a que un cliente le mande el nombre de una capital, recorre las 4 webs
 # y le devuelve el piso con mejor precio por m².
 
